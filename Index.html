@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Web Ramza</title>
+  <style>
+    /* Aurora Background */
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: "Poppins", Arial, sans-serif;
+      color: #fff;
+      background: linear-gradient(135deg, #0f172a, #1e3a8a, #7c3aed, #0ea5e9, #22c55e);
+      background-size: 400% 400%;
+      animation: aurora 15s ease infinite;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+      flex-direction: column;
+    }
+    @keyframes aurora {
+      0% {background-position: 0% 50%;}
+      50% {background-position: 100% 50%;}
+      100% {background-position: 0% 50%;}
+    }
+
+    /* Tulisan Berjalan */
+    marquee {
+      font-size: 1.2rem;
+      font-weight: bold;
+      color: #facc15;
+      margin-bottom: 15px;
+    }
+
+    /* Card Utama */
+    .card {
+      max-width: 600px;
+      width: 100%;
+      background: rgba(255, 255, 255, 0.12);
+      border-radius: 20px;
+      padding: 28px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+      backdrop-filter: blur(12px);
+      animation: fadeIn 1.5s ease;
+      text-align: center;
+    }
+    @keyframes fadeIn {
+      from {opacity: 0; transform: translateY(30px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+
+    h1 {
+      margin-bottom: 20px;
+      font-size: 1.8rem;
+      color: #facc15;
+    }
+
+    /* Tentang Saya */
+    .about {
+      background: rgba(0,0,0,0.35);
+      padding: 16px;
+      border-radius: 12px;
+      margin-bottom: 20px;
+      text-align: center;
+      line-height: 1.6;
+    }
+    .about strong {
+      display: block;
+      font-size: 1.1rem;
+      margin-bottom: 8px;
+      color: #38bdf8;
+    }
+
+    /* Judul Informasi */
+    .info-title {
+      font-size: 1.3rem;
+      font-weight: bold;
+      color: #34d399;
+      margin-bottom: 12px;
+    }
+
+    /* Kotak Biodata gabungan */
+    .biodata {
+      background: rgba(0,0,0,0.35);
+      padding: 18px;
+      border-radius: 12px;
+      margin-bottom: 20px;
+      text-align: left;
+      line-height: 1.6;
+    }
+    .biodata strong {
+      color: #fbbf24;
+    }
+
+    .footer {
+      margin-top: 10px;
+      font-style: italic;
+      color: #e2e8f0;
+    }
+  </style>
+</head>
+<body>
+  <!-- Tulisan Berjalan -->
+  <marquee behavior="scroll" direction="left">
+    Selamat Datang di Profil Saya
+  </marquee>
+
+  <div class="card">
+    <h1>Halo, nama saya Ramza</h1>
+
+    <div class="about">
+      <strong>Tentang Saya</strong>
+      Saya lahir di Pekanbaru pada tanggal 20 September 2009. 
+      Saya orangnya baik. Saya bermain game, membaca komik, 
+      dan menonton sebuah film.
+    </div>
+
+    <div class="info-title">Informasi Diri</div>
+
+    <div class="biodata">
+      <p><strong>Nama:</strong> M. Ramza Riady</p>
+      <p><strong>Kelas:</strong> XI.6</p>
+      <p><strong>Hobi:</strong> Membaca, Menulis, Ngoding</p>
+      <p><strong>Sekolah:</strong> SMAN 14 Pekanbaru</p>
+      <p><strong>Cita-cita:</strong> Menjadi Pengusaha</p>
+    </div>
+
+    <div class="footer">
+      Terima kasih telah mengunjungi web saya
+    </div>
+  </div>
+</body>
+</html>
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Emoji Bergerak</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: #0f172a;
+      overflow: hidden;
+    }
+
+    .emoji {
+      position: absolute;
+      font-size: 3rem;
+      animation: float 6s infinite ease-in-out;
+    }
+
+    .emoji:nth-child(1) { left: 10%; animation-delay: 0s; }
+    .emoji:nth-child(2) { left: 30%; animation-delay: 1s; }
+    .emoji:nth-child(3) { left: 50%; animation-delay: 2s; }
+    .emoji:nth-child(4) { left: 70%; animation-delay: 3s; }
+    .emoji:nth-child(5) { left: 90%; animation-delay: 4s; }
+
+    @keyframes float {
+      0%   { top: 100%; transform: rotate(0deg); }
+      50%  { top: 40%; transform: rotate(180deg); }
+      100% { top: -10%; transform: rotate(360deg); }
+    }
+  </style>
+</head>
+<body>
+  <div class="emoji">🚀</div>
+</body>
+</html>
+
